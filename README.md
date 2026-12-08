@@ -1,260 +1,360 @@
 
-# Hi, I'm Jenish Upadhyay
+<div align="center">
 
-### Machine Learning | Generative AI | Deep Learning | Software Engineering
+# Jenish Upadhyay
 
-Computer Engineering undergraduate at **Pandit Deendayal Energy University (PDEU)**, graduating in 2027. I build practical machine learning systems, LLM-powered applications, and software solutions.
+### Machine Learning | Generative AI | Software Engineering
 
-[LinkedIn](https://www.linkedin.com/in/jenishupadhyay/) • [GitHub](https://github.com/Jenish045) • Ahmedabad, Gujarat, India
+Computer Engineering Undergraduate · PDEU · Class of 2027
+
+Building practical machine learning systems, LLM-powered applications, and software products.
+
+[GitHub](https://github.com/Jenish045) · [LinkedIn](https://www.linkedin.com/in/jenishupadhyay/)
+
+</div>
 
 ---
 
 ## About Me
 
-I am a Computer Engineering undergraduate focused on **Machine Learning, Deep Learning, Generative AI, and Software Development**.
+I'm a Computer Engineering undergraduate at **Pandit Deendayal Energy University (PDEU)**, graduating in 2027.
 
-I enjoy taking technical problems beyond experimentation — from data preprocessing and feature engineering to model development, evaluation, application development, and deployment.
+My primary interests are Machine Learning, Deep Learning, Generative AI, and software engineering. I enjoy building systems that go beyond experimentation — from data preparation and model development to backend engineering, evaluation, and application development.
 
-My experience includes:
+My work spans three areas:
 
-- Building end-to-end machine learning systems for fraud detection, network anomaly detection, and demand forecasting.
-- Developing multi-document conversational RAG applications using LangChain, FAISS, and LLM APIs.
-- Experimenting with classical ML algorithms, ensemble methods, and deep learning architectures.
-- Developing interactive applications and full-stack web solutions.
-- Working with model evaluation, retrieval benchmarking, automated testing, and deployment workflows.
+- **Machine Learning:** Developing predictive systems for fraud detection, network anomaly detection, and demand forecasting.
+- **Generative AI:** Exploring LLM applications, Retrieval-Augmented Generation, semantic search, and AI-powered developer tools.
+- **Software Engineering:** Building full-stack applications, backend services, APIs, and practical tools using modern development technologies.
 
-I am particularly interested in **ML/AI Engineering, Generative AI, LLM Applications, RAG Systems, and Software Engineering**.
+I prefer understanding how the complete system works rather than treating individual models or frameworks as isolated tools.
+
+**Currently exploring:** ML Engineering · GenAI · LLM Applications · AI Systems · Backend Development
 
 ---
 
-## Technical Skills
+# Projects
 
-**Programming Languages**
+A selection of projects covering AI/ML engineering, Generative AI, and software development.
+
+## 01. RepoLens — AI-Powered Repository Intelligence
+
+[GitHub Repository](https://github.com/Jenish045/RepoLens)
+
+RepoLens is an AI-powered developer tool designed to help developers understand unfamiliar GitHub repositories through structured code analysis and intelligent exploration.
+
+I independently conceptualized, architected, and developed the project, handling the frontend, backend, repository analysis pipeline, database integration, and AI-related workflows.
+
+**Key implementation areas**
+
+- GitHub OAuth authentication and repository access.
+- Repository ingestion using a shallow-clone analysis pipeline.
+- Source-code parsing and metadata extraction using Tree-sitter.
+- Repository structure and dependency information extraction.
+- Code chunking, embeddings, and semantic retrieval.
+- FAISS-based vector search for repository exploration.
+- LLM-assisted repository analysis.
+- FastAPI backend with modular service architecture.
+- PostgreSQL persistence using Neon, SQLAlchemy, and Alembic.
+- Secure OAuth state validation, encrypted server-side GitHub token handling, and signed sessions.
+- Analysis triggering, status tracking, and backend job management.
+
+**Technologies:** Python, FastAPI, Tree-sitter, FAISS, LLMs, PostgreSQL, Neon, SQLAlchemy, Alembic, Next.js, React, TypeScript, Tailwind CSS, Docker.
+
+---
+
+## 02. RAG Benchmark Studio — Document Intelligence & RAG Evaluation
+
+A Retrieval-Augmented Generation application designed to explore document-based question answering and evaluate retrieval quality.
+
+**Key implementation areas**
+
+- Multi-document ingestion and processing.
+- Document chunking and embedding generation.
+- FAISS-based vector retrieval.
+- Dense, keyword-based, and hybrid retrieval approaches.
+- Multi-turn conversational question answering.
+- Streaming responses.
+- RAG evaluation using RAGAS.
+- Automated testing across application components.
+
+**Testing:** 122 tests passed, with 1 warning in the reported test run.
+
+**Technologies:** Python, LangChain, FAISS, RAG, Embeddings, RAGAS, Streamlit.
+
+---
+
+## 03. Multi-Domain Financial Fraud Detection System
+
+[GitHub Repository](https://github.com/Jenish045/Multi-Domain-Financial-Fraud-Detection-System)  
+[Live Streamlit Application](https://multi-domain-financial-fraud-detection-system.streamlit.app/)
+
+An end-to-end fraud detection system covering credit-card transactions, insurance claims, and e-commerce orders.
+
+**Key implementation areas**
+
+- Processed 1.75M+ transaction records across three financial domains.
+- Built separate preprocessing and modelling pipelines for different data structures.
+- Used an Autoencoder for credit-card fraud detection.
+- Implemented Random Forest and XGBoost for insurance fraud detection.
+- Used LSTM for sequential e-commerce transaction analysis.
+- Combined domain-specific predictions using a weighted ensemble.
+- Addressed class imbalance using class weighting and validation-based threshold tuning.
+- Evaluated models using ROC-AUC, precision, recall, and F1-score.
+- Developed an interactive Streamlit application for transaction-level predictions and analysis.
+
+**Reported performance**
+
+| Metric | Result |
+|---|---:|
+| ROC-AUC | 0.9367 |
+| F1-score | 0.7407 |
+| Recall | 0.8378 |
+| Transactions | 1.75M+ |
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, XGBoost, Streamlit.
+
+---
+
+## 04. Network Anomaly Detection System
+
+[GitHub Repository](https://github.com/Jenish045/network-anomaly-detection)  
+[Live Streamlit Application](https://network-anomaly-detection-system.streamlit.app/)
+
+An unsupervised network anomaly detection system developed using the KDDTrain+ and KDDTest+ datasets.
+
+**Key implementation areas**
+
+- Analysed 148K+ network connection records with 40+ features.
+- Implemented Isolation Forest, DBSCAN, and Deep Autoencoder.
+- Used reconstruction error for Autoencoder-based anomaly scoring.
+- Developed preprocessing pipelines for categorical encoding and feature scaling.
+- Performed exploratory data analysis and outlier analysis.
+- Evaluated models using precision, recall, F1-score, and confusion matrices.
+- Created interactive Plotly visualizations.
+- Developed a Streamlit application supporting data upload, anomaly detection, model comparison, and prediction downloads.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, Plotly, Streamlit.
+
+---
+
+## 05. Grade Scale Academy — Official Website
+
+[GitHub Repository](https://github.com/Jenish045/grade-scale-academy)  
+[Live Website](https://gradescaleacademy.com/)
+
+Developed the official website for Grade Scale Academy, an overseas education consultancy.
+
+This project demonstrates my experience building and integrating a complete web application for a real-world business.
+
+**Key implementation areas**
+
+- Developed a responsive, multi-page application.
+- Built reusable components and structured application layouts.
+- Implemented pages for Home, About, Services, Countries, Contact, and Blog.
+- Developed a consultation booking workflow.
+- Integrated Google Sheets API for enquiry management without requiring a separate custom admin dashboard.
+- Integrated Resend for automated email notifications.
+- Implemented TypeScript-based form validation.
+- Worked on SEO, accessibility, animations, and responsive UI.
+- Managed application configuration and deployment workflows.
+
+**Technologies:** Next.js 15, React, TypeScript, Tailwind CSS, Node.js, Google Sheets API, Resend, Framer Motion, Vercel.
+
+---
+
+## 06. Drift-Aware Retail Demand Forecasting Pipeline
+
+[GitHub Repository](https://github.com/Jenish045/drift-aware-demand-forecasting-ml)
+
+An end-to-end demand forecasting pipeline designed to account for changing demand patterns and identify distribution shifts.
+
+**Key implementation areas**
+
+- Processed 1.05M+ historical records.
+- Engineered calendar, cyclical, lag, and rolling-window features.
+- Created product- and warehouse-level aggregations.
+- Implemented Random Forest, XGBoost, and LightGBM.
+- Used TimeSeriesSplit for temporal validation.
+- Evaluated models using MAE, RMSE, and WMAPE.
+- Integrated Kolmogorov-Smirnov drift detection to identify distribution shifts and support data-driven retraining.
+- Organized the workflow into modular components and reproducible experiments.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest, XGBoost, LightGBM.
+
+---
+
+## 07. EduPredict — Machine Learning From Scratch
+
+A student performance prediction project developed with a zero third-party machine learning dependency approach.
+
+**Key implementation areas**
+
+- Developed custom mathematical and numerical operations.
+- Implemented Linear Regression, K-Nearest Neighbours, and Decision Tree algorithms.
+- Built preprocessing and model evaluation components.
+- Worked with the UCI Student Performance dataset.
+- Developed automated unit and integration tests.
+
+**Testing:** 98 automated unit and integration tests passing.
+
+**Technologies:** Python, NumPy, Mathematics, Custom ML Algorithms, Unit Testing.
+
+---
+
+# Technical Skills
+
+My technical experience is primarily Python and ML-focused, with additional hands-on work in Generative AI, backend development, and frontend engineering.
+
+### 1. Programming Languages
+
 - Python
 - SQL
 - JavaScript
 - TypeScript
 
-**Machine Learning & Data Science**
-- Scikit-learn
-- XGBoost
-- LightGBM
-- Random Forest
-- Isolation Forest
-- DBSCAN
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Plotly
+### 2. Machine Learning & Deep Learning Frameworks
 
-**Deep Learning**
+- Scikit-learn
 - TensorFlow
 - Keras
 - PyTorch
-- Autoencoders
-- LSTM Networks
+- XGBoost
+- LightGBM
 
-**Generative AI & LLM Engineering**
+### 3. Machine Learning Algorithms & Techniques
+
+- Linear Regression
+- Logistic Regression
+- K-Nearest Neighbours (KNN)
+- Decision Trees
+- Random Forest
+- Isolation Forest
+- DBSCAN
+- Gradient Boosting
+- Autoencoders
+- Long Short-Term Memory Networks (LSTM)
+- Ensemble Learning
+- Feature Engineering
+- Model Training and Evaluation
+- Hyperparameter Tuning
+
+### 4. Generative AI & LLM Technologies
+
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - LangChain
 - LlamaIndex
 - Hugging Face Transformers
-- Sentence Transformers
 - FAISS
-- BM25
-- RAGAS
-- Prompt Engineering
-- Google Gemini API
+- Embeddings and Semantic Search
 - Vector Search
-- Embeddings
-- Hybrid Retrieval
+- Prompt Engineering
+- RAG Evaluation
+- RAGAS
+- LoRA and QLoRA
 
-**Software & Web Development**
-- Next.js
-- React.js
+### 5. Data Analysis & Scientific Computing
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Plotly
+- Jupyter Notebook
+- Exploratory Data Analysis
+- Data Preprocessing
+- Statistical Analysis
+- Time Series Analysis
+
+### 6. Backend & API Development
+
+- FastAPI
 - Node.js
-- Tailwind CSS
-- Streamlit
-- REST APIs
-- HTML
-- CSS
+- REST API Development
+- Pydantic
+- SQLAlchemy
+- Alembic
+- Server Actions
+- API Integration
 
-**Developer Tools & Platforms**
+### 7. Frontend & Web Development
+
+- Next.js
+- React
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- shadcn/ui
+- Framer Motion
+- Responsive Web Development
+
+### 8. Databases & Data Storage
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Neon
+- FAISS
+- Google Sheets API
+
+### 9. Cloud, Deployment & Developer Tools
+
+- Amazon Web Services (AWS)
+- Docker
 - Git
 - GitHub
-- Jupyter Notebook
-- Docker
 - Vercel
-- Google Sheets API
+- Streamlit
 - Resend
+- Postman
 
 ---
 
-## Featured Projects
+# Experience
 
-### 1. RAG Benchmark Studio
-**A multi-document conversational RAG application with retrieval benchmarking and evaluation.**
+### AI/ML Developer Intern — Whizent Software Solutions LLP
 
-Developed a RAG-based document chatbot supporting multi-document ingestion, contextual conversations, streaming responses, and retrieval experimentation.
-
-**Key Contributions**
-- Implemented multi-document ingestion and document preprocessing.
-- Built chunking and embedding workflows for semantic retrieval.
-- Integrated FAISS-based dense retrieval and BM25 keyword retrieval.
-- Implemented hybrid retrieval to combine semantic and keyword-based search.
-- Explored retrieval improvements and reranking strategies.
-- Integrated LLM-based response generation with retrieved document context.
-- Implemented multi-turn conversational context and streaming responses.
-- Integrated RAGAS for evaluating retrieval and generation quality.
-- Developed automated tests covering application workflows.
-
-**Technologies:** Python, LangChain, FAISS, Hugging Face, Sentence Transformers, BM25, RAGAS, Streamlit, Gemini API.
-
-[GitHub Repository](https://github.com/Jenish045/rag-benchmark-studio)
-
----
-
-### 2. Multi-Domain Financial Fraud Detection System
-**An end-to-end fraud detection system covering credit-card transactions, insurance claims, and e-commerce orders.**
-
-Developed separate machine learning pipelines for three financial domains, processing more than **1.75 million transactions**.
-
-**Key Contributions**
-- Implemented an Autoencoder for reconstruction-error-based credit-card fraud detection.
-- Developed Random Forest and XGBoost models for insurance fraud classification.
-- Implemented an LSTM model for sequential e-commerce transaction analysis.
-- Designed domain-specific preprocessing and feature engineering pipelines.
-- Combined model outputs through a weighted ensemble approach.
-- Addressed class imbalance using class weighting and validation-based threshold tuning.
-- Evaluated performance using ROC-AUC, precision, recall, and F1-score.
-- Developed an interactive Streamlit application for transaction-level predictions and analysis.
-
-**Reported Metrics**
-- ROC-AUC: 0.9367
-- F1-score: 0.7407
-- Recall: 0.8378
-
-**Technologies:** Python, Scikit-learn, TensorFlow, Keras, Autoencoders, Random Forest, XGBoost, LSTM, Streamlit.
-
-[GitHub Repository](https://github.com/Jenish045/Multi-Domain-Financial-Fraud-Detection-System) | [Live Demo](https://multi-domain-financial-fraud-detection-system.streamlit.app/)
-
----
-
-### 3. Network Anomaly Detection System
-**An unsupervised machine learning system for identifying anomalous network traffic.**
-
-Developed and compared multiple anomaly detection approaches using the KDDTrain+ and KDDTest+ datasets.
-
-**Key Contributions**
-- Implemented Isolation Forest for anomaly detection.
-- Applied DBSCAN for density-based clustering and outlier identification.
-- Developed a Deep Autoencoder using reconstruction error as an anomaly score.
-- Implemented preprocessing, categorical encoding, normalization, and feature engineering.
-- Evaluated models using precision, recall, F1-score, and confusion matrices.
-- Built interactive Plotly visualizations for anomaly analysis and model comparison.
-- Developed a Streamlit application supporting data uploads, anomaly detection, and prediction downloads.
-
-**Technologies:** Python, Scikit-learn, TensorFlow, Keras, Isolation Forest, DBSCAN, Autoencoders, Pandas, Plotly, Streamlit.
-
-[GitHub Repository](https://github.com/Jenish045/network-anomaly-detection) | [Live Demo](https://network-anomaly-detection-system.streamlit.app/)
-
----
-
-### 4. Drift-Aware Demand Forecasting Pipeline
-**A machine learning forecasting pipeline designed to handle changing retail demand patterns.**
-
-Developed a demand forecasting workflow using more than **1.05 million historical records**, with temporal validation and drift monitoring.
-
-**Key Contributions**
-- Engineered calendar and cyclical features, multi-horizon lag features, and rolling-window statistics.
-- Implemented product- and warehouse-level aggregations.
-- Trained and compared Random Forest, XGBoost, and LightGBM models.
-- Used TimeSeriesSplit to prevent temporal data leakage.
-- Evaluated models using MAE, RMSE, and WMAPE.
-- Integrated Kolmogorov-Smirnov drift detection to identify distributional shifts.
-- Designed modular preprocessing, training, and inference workflows.
-- Added testing and reproducible experimentation practices.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest, XGBoost, LightGBM, TimeSeriesSplit.
-
-[GitHub Repository](https://github.com/Jenish045/drift-aware-demand-forecasting-ml)
-
----
-
-### 5. Grade Scale Academy Website
-**Official website development for an overseas education consultancy.**
-
-Developed a responsive multi-page website using Next.js 15, React, and TypeScript.
-
-**Key Contributions**
-- Built responsive pages and reusable UI components.
-- Implemented consultation booking workflows.
-- Integrated Google Sheets API for enquiry management.
-- Integrated Resend for email notifications.
-- Implemented TypeScript-based form validation.
-- Worked on animations, SEO, accessibility, and responsive UI.
-
-**Technologies:** Next.js 15, React, TypeScript, Tailwind CSS, Node.js, Google Sheets API, Resend, Framer Motion.
-
-*Source repository is private.*
-
----
-
-## Professional Experience
-
-### AI/ML Developer Intern
-**Whizent Software Solutions LLP | May 2026 – July 2026**
+**May 2026 – July 2026 · Rajkot, Gujarat**
 
 Worked on extending existing fraud detection and network anomaly detection systems.
 
-**Responsibilities**
-- Implemented additional machine learning approaches, including deep Autoencoder-based reconstruction-error anomaly detection.
-- Worked on preprocessing, feature engineering, model development, evaluation, threshold tuning, and debugging.
-- Modularized workflows into preprocessing, training, and inference stages.
-- Developed and deployed interactive Streamlit applications for model comparison, scoring, visualization, and result export.
+- Implemented additional ML approaches, including deep Autoencoder-based reconstruction-error anomaly detection.
+- Worked on preprocessing, feature engineering, model development, evaluation, and threshold tuning.
+- Modularized ML workflows into preprocessing, training, and inference stages.
+- Developed interactive Streamlit applications for model comparison, scoring, visualization, and result export.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, Streamlit.
 
 ---
 
-## Education
+# Education
 
-**Pandit Deendayal Energy University (PDEU)**
+### Pandit Deendayal Energy University (PDEU)
 
-Bachelor of Technology — Computer Engineering  
+**B.Tech — Computer Engineering**  
 2023 – 2027
 
-CGPA: **8.13 / 10**
+CGPA: 8.13 / 10
 
 ---
 
-## Certifications
+# Certifications
 
-- **Machine Learning Specialization** — DeepLearning.AI, Coursera | January 2026  
-  [Verify Certificate](https://coursera.org/verify/specialization/YQMKMF4YDJ9B)
-
-- **AWS ML Engineer Associate Learning Plan (includes labs)** — Amazon Web Services | February 2026  
-  Learning plan completion; not the AWS certification examination.
+- Machine Learning Specialization — DeepLearning.AI
+- AWS ML Engineer Associate Learning Plan (includes labs) — Amazon Web Services
 
 ---
 
-## Areas of Interest
+# Connect With Me
 
-- Machine Learning Engineering
-- Generative AI and LLM Applications
-- Retrieval-Augmented Generation
-- Deep Learning
-- AI Application Development
-- Software Engineering
-- Data Science and Analytics
+I'm interested in connecting with people working in Machine Learning, Generative AI, software engineering, and AI-powered products.
 
----
+- GitHub: https://github.com/Jenish045
+- LinkedIn: https://www.linkedin.com/in/jenishupadhyay/
 
-## Let's Connect
+<div align="center">
 
-I am interested in connecting with developers, engineers, researchers, and teams working on Machine Learning, Generative AI, and software engineering.
+### Building practical systems. Learning through engineering.
 
-- [LinkedIn](https://www.linkedin.com/in/jenishupadhyay/)
-- [GitHub](https://github.com/Jenish045)
-
-**Building practical AI systems through machine learning, experimentation, and software engineering.**
+</div>
